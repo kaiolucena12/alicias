@@ -1,0 +1,13 @@
+import {config as agenda} from '../config/modules/Agenda';
+import {config as clientes} from '../config/modules/Clientes';
+import {config as profissionais} from '../config/modules/Profissionais';
+import {config as servicos} from '../config/modules/Servicos';
+import {config as caixa} from '../config/modules/Caixa';
+import {config as financeiro} from '../config/modules/Financeiro';
+import {config as estoque} from '../config/modules/Estoque';
+import {config as fornecedores} from '../config/modules/Fornecedores';
+import {config as compras} from '../config/modules/Compras';
+import {config as inventario} from '../config/modules/Inventario';
+import {config as usuarios} from '../config/modules/Usuarios';
+import type {Module,Config} from "../types";
+export const configs:Record<Module,Config>={agenda,clientes,profissionais,servicos,caixa,financeiro,estoque,fornecedores,compras,inventario,usuarios};
