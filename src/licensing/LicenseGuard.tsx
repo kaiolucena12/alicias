@@ -138,7 +138,7 @@ Estou com dificuldades para acessar o sistema e preciso de suporte.`;
 
         <div className="flex justify-center">
           <img
-            src="/logo.png"
+            src="/images/logo.png"
             alt="Argus Beauty"
             className="w-56 max-w-full h-auto max-h-32 object-contain"
           />
@@ -296,7 +296,7 @@ Estou com dificuldades para acessar o sistema e preciso de suporte.`;
           </p>
 
           <img
-            src="/argus.png"
+            src="/images/argus.png"
             alt="Argus IT"
             className="mx-auto w-28 h-auto max-h-14 object-contain opacity-85"
           />
